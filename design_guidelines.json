@@ -1,0 +1,167 @@
+{
+  "project_name": "Haitian Gamer Coin Exchange",
+  "domain": "Gaming E-commerce & FinTech (Mobile Payments)",
+  "theme": "dark",
+  "archetype": "Archetype 7 (Electric & Neon)",
+  "design_rationale": "Targeting young Haitian gamers buying in-game currency via MonCash and NatCash. The platform demands a high-energy, command-center aesthetic combined with cyberpunk neon accents to match gaming culture. A deep void black background establishes premium contrast and readability, while vibrant neon accents (Cyber Yellow and Blaze Red) drive emotional energy and represent the payment methods. The design uses aggressive typography and glassmorphism to establish a trustworthy, modern, and credible payment flow.",
+  "typography": {
+    "fonts": {
+      "headings": "Unbounded",
+      "body": "Outfit",
+      "mono_data": "JetBrains Mono"
+    },
+    "scales": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl tracking-tighter font-black",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl tracking-tight font-bold",
+      "h3": "text-xl sm:text-2xl tracking-tight font-bold",
+      "h4": "text-lg sm:text-xl font-semibold",
+      "body": "text-base leading-relaxed text-zinc-300",
+      "small_labels": "text-xs tracking-[0.2em] uppercase text-zinc-400 font-semibold"
+    },
+    "rules": [
+      "No generic fonts (Inter, Roboto, Space Grotesk) allowed.",
+      "Headlines MUST use tracking-tight or tracking-tighter.",
+      "Labels and overlines MUST be uppercase with wide tracking.",
+      "Game account IDs, transaction numbers, and prices MUST use JetBrains Mono for technical clarity."
+    ]
+  },
+  "color_palette": {
+    "backgrounds": {
+      "page_base": "#09090B",
+      "card_surface": "#18181B",
+      "card_elevated": "#27272A"
+    },
+    "text": {
+      "primary": "#FFFFFF",
+      "secondary": "#A1A1AA",
+      "muted": "#71717A"
+    },
+    "brand_accents": {
+      "primary_neon": "#EAB308",
+      "secondary_neon": "#EF4444",
+      "tertiary_glow": "#00E5FF"
+    },
+    "status": {
+      "success": "#22C55E",
+      "warning": "#F59E0B",
+      "error": "#EF4444",
+      "info": "#3B82F6"
+    },
+    "rules": [
+      "NEVER use pure #000000 or #808080, rely on zinc/slate tinted grays.",
+      "Primary CTA buttons must use the primary_neon (Yellow) or secondary_neon (Red) with high-contrast dark text (#000000).",
+      "Avoid Teal (#1B93A4) and Purple (#9D4CDD) as per anti-pattern rules."
+    ]
+  },
+  "layout_and_spacing": {
+    "strategy": "Generous Spacing Philosophy",
+    "scales": {
+      "section_padding": "py-24 md:py-32",
+      "container": "max-w-7xl mx-auto px-6 md:px-12",
+      "card_padding": "p-6 md:p-8"
+    },
+    "grids": {
+      "marketing": "grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 (Mode A: The Tetris Grid)",
+      "dashboard": "grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6 (Mode B: The Control Room Grid)"
+    },
+    "rules": [
+      "Mobile-first responsive always.",
+      "Containers with borders MUST have generous internal padding (p-6/p-8).",
+      "Images must not exceed 80vh on mobile."
+    ]
+  },
+  "surfaces_and_materials": {
+    "header": {
+      "type": "Glassmorphism (Crystal Variant)",
+      "classes": "sticky top-0 z-50 backdrop-blur-xl bg-zinc-950/70 border-b border-white/10 shadow-sm"
+    },
+    "cards_marketing": {
+      "type": "Retro-Futurism / The Tracing Beam",
+      "classes": "bg-zinc-900 border border-white/5 rounded-2xl relative overflow-hidden group hover:border-yellow-500/50 transition-colors duration-300 hover:shadow-[0_0_30px_rgba(234,179,8,0.1)]"
+    },
+    "cards_dashboard": {
+      "type": "Grid Borders",
+      "classes": "bg-zinc-950 border border-zinc-800 rounded-lg p-6"
+    },
+    "hero_overlay": "bg-gradient-to-r from-black/90 via-black/60 to-transparent"
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-yellow-500 text-black font-bold uppercase tracking-wide hover:bg-yellow-400 hover:-translate-y-1 transition-transform shadow-[0_0_15px_rgba(234,179,8,0.4)]",
+      "secondary": "bg-transparent border border-white/20 text-white hover:bg-white/10 hover:border-white/40 transition-all",
+      "radius": "rounded-full px-8 py-4"
+    },
+    "forms": {
+      "inputs": "bg-zinc-900/50 border border-white/10 text-white placeholder:text-zinc-500 rounded-lg focus:ring-2 focus:ring-yellow-500/50 focus:border-yellow-500 transition-all",
+      "labels": "text-sm font-semibold tracking-wide text-zinc-300 uppercase mb-2 block"
+    },
+    "rules": [
+      "Use Pure HTML/Tailwind for Marketing layout elements.",
+      "Use Shadcn UI for Forms, Modals, Dropdowns, Datepickers, and Tables.",
+      "Customize Shadcn components to remove standard 'Vercel' look (e.g., make borders darker, inputs background darker)."
+    ]
+  },
+  "imagery_and_media": {
+    "images": [
+      {
+        "category": "Hero Background",
+        "url": "https://images.unsplash.com/photo-1762264644285-aedb3344804e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODd8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMG5lb24lMjBkYXJrJTIwZ2FtaW5nJTIwYmFja2dyb3VuZHxlbnwwfHx8fDE3Nzc4NDY2ODR8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Abstract light streaks with neon colors on dark background",
+        "usage_instructions": "Use as a full-width background for the Landing Page Hero section. MUST apply the hero_overlay gradient on top."
+      },
+      {
+        "category": "How It Works / Gaming Vibe",
+        "url": "https://images.pexels.com/photos/13930769/pexels-photo-13930769.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Glowing neon game controller icon floats",
+        "usage_instructions": "Use in the 'Supported Games' section or 'How it works' background to add gaming aesthetics."
+      },
+      {
+        "category": "Testimonials / Community",
+        "url": "https://images.pexels.com/photos/7849511/pexels-photo-7849511.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Man with headset engaged in intense gaming session under neon lights.",
+        "usage_instructions": "Use for gamer community section, user profile placeholders, or testimonial visuals."
+      },
+      {
+        "category": "Payments / Order Flow",
+        "url": "https://images.unsplash.com/photo-1649040136355-dcf2801a297b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MTN8MHwxfHNlYXJjaHwxfHxtb2JpbGUlMjBwYXltZW50JTIwc21hcnRwaG9uZSUyMGRhcmt8ZW58MHx8fHwxNzc3ODQ2NjcyfDA&ixlib=rb-4.1.0&q=85",
+        "description": "Cell phone sitting on top of a pile of money",
+        "usage_instructions": "Use in the checkout flow or MonCash/NatCash explanation section."
+      }
+    ],
+    "icons": {
+      "library": "lucide-react",
+      "instruction": "Use lucide-react for standard UI icons. Size appropriately and map colors to text or accent colors."
+    }
+  },
+  "motion_and_interactions": {
+    "libraries": ["framer-motion"],
+    "hover_states": "All interactive elements MUST have explicit hover states altering background, border, text color, and subtle transform.",
+    "page_load": "Staggered fade-up for grid items and hero content using framer-motion.",
+    "marquee": "Use react-fast-marquee for a 'Kinetic Texture' banner showing supported games (eFootball, FIFA, Free Fire, PUBG, Mobile Legends) in large outline text behind the content."
+  },
+  "accessibility_and_testing": {
+    "contrast": "Ensure minimum 4.5:1 text contrast against dark backgrounds.",
+    "focus": "focus:outline-none focus:ring-2 focus:ring-yellow-500/50 focus:ring-offset-2 focus:ring-offset-zinc-950",
+    "testing_attributes": {
+      "rule": "All interactive and key informational elements MUST include a data-testid attribute in kebab-case, role-based.",
+      "examples": [
+        "data-testid='hero-cta-button'",
+        "data-testid='game-package-card'",
+        "data-testid='payment-method-select'",
+        "data-testid='order-status-badge'"
+      ]
+    }
+  },
+  "instructions_to_main_agent": [
+    "You are building a React.js application using .js and .jsx extensions (NOT .tsx).",
+    "Do NOT ask the user any clarifying questions. Execute based on these guidelines.",
+    "The UI is bilingual (FR / Kreyòl Ayisyen). Implement a language switcher. Default to FR with Kreyòl translations in state or dictionary.",
+    "Ensure the hero section clearly communicates the value proposition to Haitian gamers.",
+    "Implement the Games catalog with visually distinct cards for each game.",
+    "Build a robust Order flow requiring game account info and transaction ID upload.",
+    "Create User Auth/Dashboard and Admin Dashboard interfaces with Shadcn UI.",
+    "Do NOT use HTML <input type='date'> or <select>. Use Shadcn's components and deeply customize them to fit the dark theme.",
+    "Include framer-motion animations but respect prefers-reduced-motion where applicable.",
+    "Use the exact images provided in imagery_and_media section. Never use placeholders like via.placeholder.com."
+  ]
+}
